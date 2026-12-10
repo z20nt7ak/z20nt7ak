@@ -8,10 +8,12 @@ I mainly work with Java and am also familiar with a range of other technologies.
 **Main stack**  
 ![Java](https://img.shields.io/badge/Java-263449?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring](https://img.shields.io/badge/Spring-263449?style=flat-square&logo=spring&logoColor=6DB33F)
+![Jakarta EE](https://img.shields.io/badge/Jakarta%20EE-263449?style=flat-square)
 ![Maven](https://img.shields.io/badge/Maven-263449?style=flat-square&logo=apachemaven&logoColor=white)
 ![Gradle](https://img.shields.io/badge/Gradle-263449?style=flat-square&logo=gradle&logoColor=white)
 
 **Other languages**  
+![Kotlin](https://img.shields.io/badge/Kotlin-263449?style=flat-square&logo=kotlin&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-263449?style=flat-square&logo=python&logoColor=FFD343)
 ![C](https://img.shields.io/badge/C-263449?style=flat-square&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-263449?style=flat-square&logo=cplusplus&logoColor=white)
