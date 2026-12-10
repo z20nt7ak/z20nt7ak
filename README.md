@@ -1,7 +1,7 @@
 # Hi, I’m Danila Solodovnikov 👋
 
 Hello everyone! I’m a student at ITMO University.  
-Java is my main focus, but I work with a broad tech stack: from Python and C++ to web technologies like React and Vue.
+I mainly work with Java and am also familiar with a range of other technologies.
 
 ## Tech stack
 
