@@ -1,8 +1,9 @@
 <h1 align="center">Hi, I’m Danila Solodovnikov 👋</h1>
 
 <p align="center">
-  I’m a student at ITMO University focused on Java development.<br>
-  I’ve been coding for four years and am looking for my first internship or entry-level developer role.
+  Hello everyone 👋<br>
+  I’m a student at ITMO University.<br>
+  Java is my main focus, but I work with a broad tech stack.<br>
 </p>
 
 ## Tech stack
